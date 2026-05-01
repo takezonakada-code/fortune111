@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小柳桜子 全占術 完全鑑定書</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700;900&family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#07060c; --s1:#0d0b16; --s2:#141020;
+  --pink:#d060a0; --pink2:#f090c8; --pdim:#6a2050;
+  --text:#e8d8f0; --muted:#705870; --dim:#201828;
+  --bd:#1e1830; --bd2:#2a2040;
+  --c1:#a060e0; --c2:#e05890; --c3:#60c090; --c4:#e09050;
+  --c5:#60a8e0; --c6:#e0c050; --c7:#80d0c0; --c8:#c060d0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Shippori Mincho',serif;min-height:100vh}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 30% 20%,rgba(208,96,160,0.06) 0%,transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(160,96,224,0.05) 0%,transparent 50%);pointer-events:none;z-index:0}
+.wrap{position:relative;z-index:1;max-width:980px;margin:0 auto;padding:0 1.2rem 6rem}
+
+.hero{text-align:center;padding:5rem 1rem 3rem;border-bottom:1px solid var(--bd2);margin-bottom:3rem}
+.hero-eye{font-size:.7rem;letter-spacing:.4em;color:var(--pink);margin-bottom:1rem}
+.hero h1{font-family:'Zen Old Mincho',serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:900;background:linear-gradient(135deg,var(--pink2),var(--pink),#8a2060);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:.12em;margin-bottom:.6rem}
+.hero-profile{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.8rem;font-size:.78rem;color:var(--muted);margin-top:1rem}
+.name-hist{display:inline-flex;flex-wrap:wrap;gap:.3rem;justify-content:center;margin-top:1rem;font-size:.72rem}
+.nh{padding:2px 10px;border:1px solid var(--bd2);color:var(--muted);letter-spacing:.05em}
+.nh.now{border-color:var(--pink);color:var(--pink)}
+
+.sec-hd{display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem;padding-bottom:.5rem;border-bottom:1px solid var(--bd2)}
+.sec-num{font-size:.65rem;padding:3px 9px;letter-spacing:.1em;color:#fff}
+.sec-title{font-family:'Zen Old Mincho',serif;font-size:1.15rem;font-weight:700;letter-spacing:.1em}
+.sec-sub{font-size:.7rem;color:var(--muted);margin-left:auto;letter-spacing:.08em}
+.section{margin-bottom:2.8rem}
+
+.card{background:var(--s1);border:1px solid var(--bd);padding:1.2rem 1.4rem;margin-bottom:.8rem;position:relative}
+.card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%}
+.card-label{font-size:.68rem;letter-spacing:.15em;margin-bottom:.35rem}
+.card-val{font-family:'Zen Old Mincho',serif;font-size:1.35rem;font-weight:900;margin-bottom:.4rem}
+.card-body{font-size:.8rem;line-height:1.9;color:#b090c0}
+.tag{display:inline-block;font-size:.62rem;padding:2px 7px;border:1px solid var(--bd2);color:var(--muted);margin:.3rem .3rem 0 0;letter-spacing:.05em}
+
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.8rem}
+
+.c1 .card::before,.c1 .sec-num{background:var(--c1)} .c1 .card-label{color:var(--c1)}
+.c2 .card::before,.c2 .sec-num{background:var(--c2)} .c2 .card-label{color:var(--c2)}
+.c3 .card::before,.c3 .sec-num{background:var(--c3)} .c3 .card-label{color:var(--c3)}
+.c4 .card::before,.c4 .sec-num{background:var(--c4)} .c4 .card-label{color:var(--c4)}
+.c5 .card::before,.c5 .sec-num{background:var(--c5)} .c5 .card-label{color:var(--c5)}
+.c6 .card::before,.c6 .sec-num{background:var(--c6)} .c6 .card-label{color:var(--c6)}
+.c7 .card::before,.c7 .sec-num{background:var(--c7)} .c7 .card-label{color:var(--c7)}
+.c8 .card::before,.c8 .sec-num{background:var(--c8)} .c8 .card-label{color:var(--c8)}
+
+.bar-row{display:grid;grid-template-columns:3rem 1fr 2.5rem;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.bar-yr{font-size:.75rem;color:var(--muted);text-align:right}
+.bar-track{background:rgba(255,255,255,.05);height:22px;overflow:hidden}
+.bar-fill{height:100%;display:flex;align-items:center;padding-left:8px;font-size:.65rem;letter-spacing:.08em}
+.bar-sc{font-size:.72rem;color:var(--pink2);font-weight:600}
+.y25{background:#3a1a5c;color:#e0b8f8;width:88%}
+.y26{background:#1a3a5c;color:#b8d8f8;width:96%}
+.y27{background:#5c1a2a;color:#f8b8c8;width:62%}
+.y28{background:#1a4a3a;color:#a8f0d0;width:82%}
+.y29{background:#4a3a1a;color:#f0e0a8;width:78%}
+
+.name-card{background:var(--s1);border:1px solid var(--bd);padding:1rem 1.1rem;position:relative}
+.name-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:2px}
+.nc-old::before{background:#555} .nc-mid::before{background:var(--c4)} .nc-now::before{background:var(--pink)}
+.nc-head{font-family:'Zen Old Mincho',serif;font-size:1rem;font-weight:700;margin-bottom:.5rem}
+.nc-sub{font-size:.65rem;color:var(--muted);margin-bottom:.6rem}
+.nc-row{display:flex;justify-content:space-between;font-size:.72rem;padding:.2rem 0;border-bottom:1px solid var(--dim)}
+.nc-row:last-child{border-bottom:none}
+.nc-k{color:var(--muted)} .nc-v{font-weight:600}
+.kichi-大吉{color:#ff9090} .kichi-吉{color:#d4a843} .kichi-凶{color:#555}
+
+.alert-card{background:#1a0a10;border:1px solid #6a1a2a;padding:1rem 1.2rem;margin-bottom:.8rem}
+.alert-label{font-size:.68rem;color:#d04060;letter-spacing:.15em;margin-bottom:.3rem}
+
+.summary{background:linear-gradient(135deg,#060408,#0a0614);border:1px solid var(--bd2);padding:2.5rem;text-align:center;margin-top:3rem}
+.summary::before,.summary::after{content:'❋  ❋  ❋';display:block;color:var(--pdim);font-size:.8rem;letter-spacing:.6em}
+.summary::before{margin-bottom:1.5rem} .summary::after{margin-top:1.5rem}
+.summary-title{font-family:'Zen Old Mincho',serif;font-size:1.1rem;color:var(--pink);letter-spacing:.2em;margin-bottom:1rem}
+.summary-text{font-size:.88rem;line-height:2.3;color:#c0a0c8;max-width:640px;margin:0 auto}
+.hl{color:var(--pink2);font-weight:700} .hl-g{color:#80f0c0;font-weight:700}
+
+.divider{text-align:center;color:var(--pdim);font-size:.8rem;letter-spacing:.8em;margin:2rem 0;opacity:.4}
+.vs-box{background:var(--dim);border:1px solid var(--bd2);padding:.8rem 1rem;margin:.5rem 0;font-size:.78rem;display:flex;align-items:center;gap:.8rem}
+.vs-label{color:var(--muted);font-size:.65rem;min-width:4rem}
+.vs-val{color:var(--text);font-weight:600}
+@media(max-width:600px){.g2,.g3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="hero-eye">全占術 完全鑑定書 — 2025年版</div>
+  <h1>小柳 桜子</h1>
+  <div class="name-hist">
+    <span class="nh">小柳桜子（生来・現在）</span>
+    <span class="nh now">小柳桜子（現在）★</span>
+    <span class="nh">山口桜子（母再婚後）</span>
+  </div>
+  <div class="hero-profile">
+    <span>1999年3月5日</span><span>PM6:56</span><span>神奈川県横浜市</span>
+    <span>女性</span><span>B型</span><span>右利き</span><span>東京都世田谷区在住</span>
+  </div>
+</div>
+
+<!-- ========== 東洋命術 ========== -->
+<div class="section c1">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅰ</span>
+    <span class="sec-title" style="color:var(--c1)">東洋命術系</span>
+    <span class="sec-sub">六星・九星・四柱・算命・宿曜</span>
+  </div>
+
+  <div class="card">
+    <div class="card-label">六星占術 ／ 基本数9・女性</div>
+    <div class="card-val">金星人（＋）</div>
+    <div class="card-body">1+9+9+9+0+3+0+5＝36→3+6＝<strong style="color:var(--text)">基本数9</strong>。女性の9は<strong style="color:var(--pink2)">金星人プラス</strong>。美・知性・センス・社交性を司る星。外見と内面双方に洗練を求め、人との調和を重んじる。プラスは積極性を加え、美的な目標に向かって自分を磨き続ける完璧主義者。<strong style="color:var(--pink2)">「美しくあることが力になる」</strong>という信念を持つ。</div>
+    <span class="tag">美・知性・センス</span><span class="tag">社交的</span><span class="tag">完璧主義</span>
+  </div>
+  <div class="g3">
+    <div class="card">
+      <div class="card-label">2025年の運気</div>
+      <div class="card-val" style="font-size:1.1rem">成長（3番目）</div>
+      <div class="card-body">根が張り幹が太くなる段階。実力と才能が外に見え始める。</div>
+    </div>
+    <div class="card" style="border-color:var(--c1)">
+      <div class="card-label">2026年の運気🔥</div>
+      <div class="card-val" style="font-size:1.1rem">充実（4番目）</div>
+      <div class="card-body">実りの時。努力が目に見える成果として現れる年。金星人の最強期。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">2027年の運気⚠️</div>
+      <div class="card-val" style="font-size:1.1rem">乱気（5番目）</div>
+      <div class="card-body">波乱・変化・試練の年。大きな決断は避け、守りを固める。</div>
+    </div>
+  </div>
+
+  <div class="divider">─────</div>
+
+  <div class="card">
+    <div class="card-label">九星気学 ／ (11−1)%9＝1</div>
+    <div class="card-val">一白水星（本命）／ 八白土星（月命）</div>
+    <div class="card-body">水・知恵・柔軟性・流れ・内省を象徴する一白水星。見かけは穏やかだが内に深い知性と感受性を持つ。月命・八白土星（山・変革・蓄積）との組み合わせは<strong style="color:var(--pink2)">「流れるような柔軟性と、山のような芯の強さの二重性」</strong>。表面の柔らかさの裏に強固な意志を秘める。</div>
+    <span class="tag">水の星・柔軟性</span><span class="tag">内省・知恵</span><span class="tag">月命:八白（芯の強さ）</span>
+  </div>
+  <div class="g3">
+    <div class="card">
+      <div class="card-label">2025年 一白の位置</div>
+      <div class="card-val" style="font-size:1rem">南東（縁・情報）</div>
+      <div class="card-body">中心星:二黒。縁とコミュニケーションが開運の鍵。</div>
+    </div>
+    <div class="card" style="border-color:var(--c1)">
+      <div class="card-label">2026年 一白の位置🔥</div>
+      <div class="card-val" style="font-size:1rem">中宮（最強！）</div>
+      <div class="card-body"><strong style="color:var(--pink2)">中宮回座——9年に1度の最強位置。全方位に影響力発揮。</strong></div>
+    </div>
+    <div class="card">
+      <div class="card-label">2027年 一白の位置</div>
+      <div class="card-val" style="font-size:1rem">北西（責任・天）</div>
+      <div class="card-body">中心星:九紫。天・権威・責任の方位。重い役割が回る。</div>
+    </div>
+  </div>
+
+  <div class="alert-card">
+    <div class="alert-label">⚡ 重要 ── 2026年は九星中宮回座の年</div>
+    <div style="font-size:.8rem;color:#e0a0b0;line-height:1.8">仲田武造さんの中宮回座は<strong>2027年</strong>。小柳桜子さんの中宮回座は<strong>2026年</strong>。二人のピークが1年ずれている。<strong style="color:var(--pink2)">桜子さんが2026年に最大化、武造さんが2027年に最大化</strong>——事業で言えば桜子さんが先に土台を作り、武造さんが翌年に爆発させる、という理想的な役割分担になる可能性がある。</div>
+  </div>
+
+  <div class="divider">─────</div>
+
+  <div class="card">
+    <div class="card-label">四柱推命 ／ 命式</div>
+    <div class="card-val">己卯 ／ 丙寅 ／ 丙辰 ／ 丁酉</div>
+    <div class="card-body">
+      <strong style="color:var(--text)">年柱：己卯</strong> 土×木。大地に根付く柔らかな木。安定感と柔軟性。<br>
+      <strong style="color:var(--text)">月柱：丙寅</strong> 火×木。木が火を生じる相生。行動力と情熱の柱。<br>
+      <strong style="color:var(--text)">日柱：丙辰</strong> 火×土。日干は丙（陽火）。太陽・輝き・情熱・明朗の象徴。<br>
+      <strong style="color:var(--text)">時柱：丁酉</strong> 火×金。PM6:56・酉の刻。丁の柔らかな火が金を彫る。<br><br>
+      五行：<strong style="color:var(--pink2)">火3・土2・木2・金1</strong>（水ゼロ）。火旺の命式——情熱・表現力・直感・輝きが突出。日干丙（陽火）は太陽そのもの。周囲を自然と明るく照らす存在。<strong style="color:var(--pink2)">月干丙→比肩（同じ丙が並ぶ）</strong>は意志の強さと自立心の象徴。
+    </div>
+    <span class="tag">火旺の命式</span><span class="tag">日干:丙（陽火・太陽）</span><span class="tag">月干丙→比肩</span><span class="tag">年干己→傷官</span>
+  </div>
+
+  <div class="divider">─────</div>
+
+  <div class="card">
+    <div class="card-label">算命学 ／ 天中殺</div>
+    <div class="card-val">子丑天中殺（終了・開運期）</div>
+    <div class="card-body">日柱・丙辰は六十干支53番→グループ6→<strong style="color:var(--text)">子丑天中殺</strong>。空亡年は子年（2020）・丑年（2021）。<strong style="color:var(--pink2)">天中殺はすでに4年前に終了。現在は完全な開運期</strong>。<br><br>
+    ここで重要な発見：<strong style="color:var(--pink2)">仲田武造さんも同じ子丑天中殺</strong>（乙卯=52番、丙辰=53番、連続した番号）。二人は同じ天中殺グループに属し、同じ時期に試練を経験し、同じ時期に開運している。これは算命学的に「同じ運命の波を持つ」ことを意味する。</div>
+    <span class="tag">2020〜2021年終了</span><span class="tag">武造さんと同グループ</span><span class="tag">現在:完全開運期</span>
+  </div>
+
+  <div class="divider">─────</div>
+
+  <div class="card">
+    <div class="card-label">宿曜占術 ／ 1986/1/1基準 4811日÷27余5</div>
+    <div class="card-val">尾宿（びしゅく）——繁栄と多産の宿</div>
+    <div class="card-body">27宿の中で「繁栄・豊かさ・多才・愛情深さ」を象徴する尾宿。感情が豊かで人を引き付ける磁力があり、<strong style="color:var(--pink2)">どこにいても中心的な存在</strong>になりやすい。家族・仲間への深い愛情と、強い生命エネルギーが特徴。尾宿は「火の宿」とも呼ばれ、日干丙（太陽）との一致が顕著。</div>
+    <span class="tag">繁栄の宿</span><span class="tag">愛情深い</span><span class="tag">生命エネルギー旺盛</span>
+  </div>
+</div>
+
+<!-- ========== 西洋占星術 ========== -->
+<div class="section c2">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅱ</span>
+    <span class="sec-title" style="color:var(--c2)">西洋占星術系</span>
+    <span class="sec-sub">太陽・月・ASC・タロット</span>
+  </div>
+  <div class="g3">
+    <div class="card">
+      <div class="card-label">太陽星座</div>
+      <div class="card-val">魚座 ♓</div>
+      <div class="card-body">2/19〜3/20。海王星支配の水の星座。共感・直感・夢・神秘・芸術。境界を超える感受性の持ち主。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">ASC（概算）</div>
+      <div class="card-val">天秤座 ♎（概算）</div>
+      <div class="card-body">横浜市、PM6:56（18:56）出生。夕方の出生はASCが西の星座に。天秤座は美・調和・対人関係。※精密計算は専用ソフト要確認。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">タロット誕生日カード</div>
+      <div class="card-val">IX. 隠者</div>
+      <div class="card-body">LPN9→大アルカナIX。内なる光で道を照らす。智慧・内省・指導・独自の真実を探求する魂。</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-label">魚座×丙（太陽）×一白水星の三重奏</div>
+    <div class="card-val">「水の感受性」と「火の輝き」の融合</div>
+    <div class="card-body">魚座（水・感受性・直感）×日干丙（陽火・太陽・輝き）×一白水星（水・知恵）という命式は表面上の矛盾に見えるが、これは<strong style="color:var(--pink2)">「深海に太陽が差し込むような特別な輝き」</strong>を持つことを意味する。感受性が高く人の心に寄り添いながら（水）、前向きなエネルギーで周囲を明るく照らす（火）稀な資質。</div>
+    <span class="tag">水と火の融合</span><span class="tag">稀有な命式</span>
+  </div>
+</div>
+
+<!-- ========== 数・文字系 ========== -->
+<div class="section c3">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅲ</span>
+    <span class="sec-title" style="color:var(--c3)">数・文字系</span>
+    <span class="sec-sub">数秘術・マヤ暦・ゲオマンシー</span>
+  </div>
+  <div class="card">
+    <div class="card-label">数秘術（ヌメロロジー）</div>
+    <div class="card-val">LPN 9 ／ 誕生日数 5</div>
+    <div class="card-body">1+9+9+9+0+3+0+5＝36→<strong style="color:var(--text)">LPN9</strong>。9は「完結・普遍的な愛・奉仕・手放し」の数。1〜8すべての数の集大成であり、人類への貢献と無条件の愛が人生のテーマ。誕生日数5は自由・変化・冒険・多才。<br><br>
+    魂の数：9（普遍的な愛） / 個性数：8（力・達成） / 表現数：8（収穫・物質的成功）。<strong style="color:var(--pink2)">LPN9の精神性と、表現数8の物質的実力の組み合わせ</strong>——高い理想を持ちながら、現実でも結果を出せる稀なバランス。</div>
+    <span class="tag">LPN9:完結・普遍的愛</span><span class="tag">誕生日数5:自由・多才</span><span class="tag">表現数8:実力</span>
+  </div>
+  <div class="g3">
+    <div class="card" style="border-color:var(--c3)">
+      <div class="card-label">2025年 個人年数🔥</div>
+      <div class="card-val">8（収穫・力）</div>
+      <div class="card-body">努力が金銭的報酬として返ってくる。物質的成功の年。</div>
+    </div>
+    <div class="card" style="border-color:var(--c3)">
+      <div class="card-label">2026年 個人年数🔥</div>
+      <div class="card-val">9（完結・手放し）</div>
+      <div class="card-body">LPN9と個人年数9が重なる特別な年。大きなサイクルの完成。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">2027年 個人年数</div>
+      <div class="card-val">1（新始動）</div>
+      <div class="card-body">新しいサイクルの幕開け。ゼロからの独立・先頭に立つ年。</div>
+    </div>
+  </div>
+
+  <div class="divider">─────</div>
+
+  <div class="card">
+    <div class="card-label">マヤ暦（ツォルキン）／ 1987/8/17=KIN1基準 4218日後</div>
+    <div class="card-val">KIN59 ／ 音7の青い嵐</div>
+    <div class="card-body"><strong style="color:var(--text)">青い嵐（KIN59）</strong>：変容・エネルギー・自己変革・触媒を象徴。周囲を巻き込んで大きな変化を起こす「触媒」としての役割を持つ紋章。<strong style="color:var(--pink2)">音7は「共鳴・反映・神秘的な一致」</strong>——7は全260日周期の中心的な音で、霊的な調和と内なる知恵を示す。「青い嵐は止まることなく、すべてを変容させる風」。</div>
+    <span class="tag">KIN59</span><span class="tag">音7（共鳴・神秘）</span><span class="tag">変容の触媒</span>
+  </div>
+</div>
+
+<!-- ========== 姓名判断 ========== -->
+<div class="section c4">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅳ</span>
+    <span class="sec-title" style="color:var(--c4)">姓名判断 ／ 二名義比較</span>
+    <span class="sec-sub">小柳桜子（生来・現在）vs 山口桜子（母再婚後）</span>
+  </div>
+  <div class="g2">
+    <div class="name-card nc-now">
+      <div class="nc-head">小柳桜子 ★生来・現在</div>
+      <div class="nc-sub">小3+柳9+桜10+子3</div>
+      <div class="nc-row"><span class="nc-k">天格（姓）</span><span class="nc-v kichi-凶">12 凶（外見は良いが内実薄）</span></div>
+      <div class="nc-row"><span class="nc-k">地格（名）</span><span class="nc-v kichi-大吉">13 大吉（人望・知性・人気）</span></div>
+      <div class="nc-row"><span class="nc-k">人格（主運）</span><span class="nc-v kichi-凶">19 凶（苦難・孤立・波乱）</span></div>
+      <div class="nc-row"><span class="nc-k">外格（社会）</span><span class="nc-v kichi-吉">6 吉（誠実・信頼）</span></div>
+      <div class="nc-row"><span class="nc-k">総格（晩年）</span><span class="nc-v kichi-吉">25 吉（安定・誠実）</span></div>
+      <div style="font-size:.7rem;color:#e09090;margin-top:.6rem">人格19（凶）が最大の注意点。主運に凶数があると本人の努力が実りにくい・人間関係での孤立感が生じやすい傾向。地格13（大吉）の「人望」が救いになる。</div>
+    </div>
+    <div class="name-card nc-mid">
+      <div class="nc-head">山口桜子（母再婚後）</div>
+      <div class="nc-sub">山3+口3+桜10+子3</div>
+      <div class="nc-row"><span class="nc-k">天格（姓）</span><span class="nc-v kichi-吉">6 吉（誠実・信頼）</span></div>
+      <div class="nc-row"><span class="nc-k">地格（名）</span><span class="nc-v kichi-大吉">13 大吉（人望・知性）</span></div>
+      <div class="nc-row"><span class="nc-k">人格（主運）</span><span class="nc-v kichi-大吉">13 大吉（人望・リーダー）</span></div>
+      <div class="nc-row"><span class="nc-k">外格（社会）</span><span class="nc-v kichi-吉">6 吉（誠実・信頼）</span></div>
+      <div class="nc-row"><span class="nc-k">総格（晩年）</span><span class="nc-v kichi-凶">19 凶（苦難・波乱）</span></div>
+      <div style="font-size:.7rem;color:#a090b0;margin-top:.6rem">人格が13（大吉）に上昇。総格19（凶）は晩年への注意。人格と地格が両方13という強力な人望の数。</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:.8rem">
+    <div class="card-label">二名義 総評 ＆ 重要アドバイス</div>
+    <div class="card-val" style="font-size:1rem">地格13（大吉・人望）は両名義で共通の天命</div>
+    <div class="card-body">どちらの名前でも<strong style="color:var(--pink2)">地格13「人望・知性・人気」が大吉</strong>——これは桜子さん自身が本質的に持つ「人を引きつける力」の表れ。<br><br>
+    現在の小柳桜子は人格19（凶）という主運の凶数を持つ。これは「努力が空回りしやすい・対人関係で孤立感を感じやすい」ことを示す。ただし四柱推命では丙（太陽）・九星では一白水星の中宮回座（2026年）という強運が凶数を補っている。<strong style="color:var(--pink2)">2026年の中宮回座が人格19の凶を押し切る最大のチャンス</strong>。</div>
+    <span class="tag">地格13:両名義共通</span><span class="tag">人格19:注意→2026年に突破</span>
+  </div>
+</div>
+
+<!-- ========== 身体・相術系 ========== -->
+<div class="section c5">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅴ</span>
+    <span class="sec-title" style="color:var(--c5)">身体・相術系</span>
+    <span class="sec-sub">血液型・手相・人相・風水</span>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">血液型占い（B型）</div>
+      <div class="card-val">自由奔放な個性派</div>
+      <div class="card-body">B型の自由さ・マイペース・創造性・個人主義が基盤。ルールより感性を優先し、好奇心のまま動く。熱しやすく冷めやすい側面があるが、情熱が続く分野では圧倒的な集中力を発揮。日干丙（太陽）との組み合わせで<strong style="color:var(--pink2)">「明るくて独特な存在感」</strong>が際立つ。</div>
+      <span class="tag">自由・個性的</span><span class="tag">感性優先</span>
+    </div>
+    <div class="card">
+      <div class="card-label">風水 本命卦 ／ 1999年女性</div>
+      <div class="card-val">乾（けん）・北西・金</div>
+      <div class="card-body">1999年女性の本命卦は乾（=6）。西四命グループ。<strong style="color:var(--pink2)">吉方位：西・北西・南西・北東</strong>。東京世田谷から見て西方向が吉。乾は「天・権威・リーダー・独立」を象徴。一白水星（水）と乾（金）の金生水——金が水を生じる吉の相生。</div>
+      <span class="tag">西四命</span><span class="tag">吉方:西・北西・南西・北東</span>
+    </div>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">手相（右利き・主要手=右手）</div>
+      <div class="card-val">感情線・太陽線が主軸</div>
+      <div class="card-body">丙（太陽・感情）×魚座（感受性）×B型（感性重視）から推定。感情線が長く豊か——深い愛情と豊かな感受性。太陽線（薬指下の縦線）が現れやすい命式で、才能・名声・輝きへの道が開けている。右利きは左脳優位で論理と感情のバランスが取れる。</div>
+      <span class="tag">右利き→左脳バランス</span><span class="tag">推定値</span>
+    </div>
+    <div class="card">
+      <div class="card-label">人相観相学（命式から推定）</div>
+      <div class="card-val">火形＋水形の複合相</div>
+      <div class="card-body">火旺の命式（丙丙丁）から火形相（輝く目・表情豊か・存在感）と、魚座・一白水星の水の気から水形相（柔らかな印象・感情が表情に出る）の複合。明るく親しみやすい笑顔と、深みのある目が特徴とされる組み合わせ。</div>
+      <span class="tag">推定値</span><span class="tag">火形+水形</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 自然・動物系 ========== -->
+<div class="section c6">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅵ</span>
+    <span class="sec-title" style="color:var(--c6)">自然・動物・直感系</span>
+    <span class="sec-sub">動物占い・誕生花・誕生石・守護動物・エニアグラム</span>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">好きな動物（猫）から読む</div>
+      <div class="card-val">守護動物：猫（ねこ）</div>
+      <div class="card-body">猫のスピリットアニマル的意味：<strong style="color:var(--pink2)">独立性・神秘・好奇心・優雅さ・自己ペース</strong>。猫は「自分のルールで生きる」象徴——B型の自由奔放さ、金星人(+)の美的センス、魚座の神秘性と完璧に一致。一白水星の「水」と猫の「しなやかさ」も連動。「誰にも完全には支配されないが、心を開いた相手には深い愛情を注ぐ」が猫=桜子さんの本質。</div>
+      <span class="tag">独立・神秘・優雅</span><span class="tag">自己ペース</span><span class="tag">深い愛情</span>
+    </div>
+    <div class="card">
+      <div class="card-label">エニアグラム（推定）</div>
+      <div class="card-val">タイプ4「個人主義者」</div>
+      <div class="card-body">魚座×一白水星×LPN9の組み合わせから推定。感受性豊か・独創的・美的感覚が高い・深い感情体験を求める。自分の独自性を大切にし、「自分だけの美しさ」を追求する。ウィング3（達成者）またはウィング5（研究者）。金星人(+)の美的完璧主義とも一致。</div>
+      <span class="tag">感受性豊か</span><span class="tag">独創的</span><span class="tag">ウィング3または5</span>
+    </div>
+  </div>
+  <div class="g3">
+    <div class="card">
+      <div class="card-label">誕生花（3月5日）</div>
+      <div class="card-val">フリージア</div>
+      <div class="card-body">花言葉「無邪気・純潔・信頼」。清らかな香りと明るい色——丙（太陽）の輝きと一致。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">誕生石（3月）</div>
+      <div class="card-val">アクアマリン</div>
+      <div class="card-body">「勇敢・聡明・幸福」。水の透明感と海の深さ。一白水星との完全一致。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">守護動物（宿曜・命式から）</div>
+      <div class="card-val">孔雀（くじゃく）</div>
+      <div class="card-body">金星人×丙（太陽）×尾宿（繁栄）から導く守護動物。美・誇り・変容・復活の象徴。</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 現代・その他系 ========== -->
+<div class="section c7">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅶ</span>
+    <span class="sec-title" style="color:var(--c7)">現代・心理・その他系</span>
+    <span class="sec-sub">前世・チャクラ・オーラ・カルマ数</span>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">前世占い（数秘・算命学から）</div>
+      <div class="card-val">カルミックナンバー：なし（LPN9）</div>
+      <div class="card-body">LPN9は1〜8すべての数の集大成——<strong style="color:var(--pink2)">多くの転生を経て今世で「完結」を迎える魂</strong>と読む。数秘的には前世での豊富な経験知を今世に持ち込んでいる「老いた魂」の特性。ドラコニック占星術では南交点（前世）から「芸術・美・奉仕に関わった経験を持つ魂」の傾向が読み取れる。</div>
+      <span class="tag">多転生の完結型</span><span class="tag">豊富な経験知</span>
+    </div>
+    <div class="card">
+      <div class="card-label">チャクラ診断（命式から推定）</div>
+      <div class="card-val">第4チャクラ（愛・共感）優勢</div>
+      <div class="card-body">アナーハタ（胸・緑・愛・共感・癒し）が特に活性化していると推定。LPN9×魚座×一白水星の組み合わせはすべて「愛・共感・つながり」の第4チャクラと対応。第2（創造・感情）と第6（直感・第三の目）も活性化。<strong style="color:var(--pink2)">「感じる力」が全チャクラの核心</strong>。</div>
+      <span class="tag">第4:愛・共感が優勢</span><span class="tag">第2・6も活性</span>
+    </div>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">オーラ診断（推定）</div>
+      <div class="card-val">ブルー〜バイオレットのオーラ</div>
+      <div class="card-body">一白水星（水・知恵）×魚座（霊性・直感）×LPN9（普遍的愛）の組み合わせから青（コミュニケーション・平和・真実）と紫（霊性・直感）のオーラが混在すると推定。<strong style="color:var(--pink2)">「その場に来ると空気が柔らかくなる」</strong>タイプ。癒しと共感のエネルギーを自然に放出する。</div>
+      <span class="tag">推定値</span><span class="tag">ブルー:平和・癒し</span>
+    </div>
+    <div class="card">
+      <div class="card-label">魂の年齢（ソウルエイジ）</div>
+      <div class="card-val">老いた魂——完結と統合</div>
+      <div class="card-body">LPN9は「老いた魂」の典型数。超然とした視点・多様性の受容・内なる平和を求める傾向がある。タロットの「IX 隠者」も内なる光で独自の道を照らす老いた賢者の象徴。<strong style="color:var(--pink2)">「世間の常識より内なる真実を優先する」</strong>魂の特性を持つ。</div>
+      <span class="tag">老いた魂</span><span class="tag">内なる真実優先</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 5年間運気 ========== -->
+<div class="section c8">
+  <div class="sec-hd">
+    <span class="sec-num">Ⅷ</span>
+    <span class="sec-title" style="color:var(--c8)">2025〜2029 五年間 総合運気</span>
+    <span class="sec-sub">全占術クロス分析</span>
+  </div>
+  <div class="card" style="margin-bottom:1rem">
+    <div class="card-label">五年間 運気グラフ（全占術統合スコア）</div>
+    <div style="padding:.5rem 0">
+      <div class="bar-row"><div class="bar-yr">2025</div><div class="bar-track"><div class="bar-fill y25">成長・個人年8収穫・一白:南東</div></div><div class="bar-sc">88</div></div>
+      <div class="bar-row"><div class="bar-yr">2026</div><div class="bar-track"><div class="bar-fill y26">充実・個人年9完結・中宮最強🔥</div></div><div class="bar-sc">96</div></div>
+      <div class="bar-row"><div class="bar-yr">2027</div><div class="bar-track"><div class="bar-fill y27">乱気・個人年1始動・一白:北西</div></div><div class="bar-sc">60%</div></div>
+      <div class="bar-row"><div class="bar-yr">2028</div><div class="bar-track"><div class="bar-fill y28">再生・個人年2協力</div></div><div class="bar-sc">82</div></div>
+      <div class="bar-row"><div class="bar-yr">2029</div><div class="bar-track"><div class="bar-fill y29">整理・個人年3創造</div></div><div class="bar-sc">76</div></div>
+    </div>
+  </div>
+
+  <div class="alert-card">
+    <div class="alert-label">⚡ 最重要 ── 2026年が桜子さんの人生の転換点</div>
+    <div style="font-size:.8rem;color:#e0a0c0;line-height:1.9">
+      <strong>九星気学：一白水星が中宮回座</strong>（9年に1度の最強）<br>
+      <strong>六星占術：充実</strong>（実りの時・成果が出る）<br>
+      <strong>数秘術：個人年数9</strong>（LPN9との二重9——大きなサイクルの完結）<br>
+      <strong>四柱推命：丙午年</strong>（日干丙と同じ火の年——自分らしく輝ける年）<br><br>
+      これほど強い年が重なるのは稀。<strong style="color:var(--pink2)">2025年に積み上げ、2026年に爆発させることが、この5年間の最重要戦略</strong>。
+    </div>
+  </div>
+
+  <div class="g2">
+    <div class="card">
+      <div class="card-label">2027年 注意事項</div>
+      <div class="card-val" style="font-size:1rem">六星「乱気」の過ごし方</div>
+      <div class="card-body">①大きな変化・独立・転職は避ける ②2026年の実績・関係性を守る ③個人年数1（新始動）のエネルギーは来年のための種蒔きに使う。内側を強化する年として活かす。</div>
+    </div>
+    <div class="card">
+      <div class="card-label">武造さんとの連携</div>
+      <div class="card-val" style="font-size:1rem">2026→2027バトンタッチ</div>
+      <div class="card-body">桜子さんのピーク2026（中宮）→ 武造さんのピーク2027（中宮）。<strong style="color:var(--pink2)">二人が連続してピークを迎える稀な配置</strong>。桜子さんが2026年に道を拓き、武造さんが2027年にそれを爆発させる役割分担が運命的に組まれている。</div>
+    </div>
+  </div>
+</div>
+
+<!-- 総合鑑定 -->
+<div class="summary">
+  <div class="summary-title">◈ 全占術 統合鑑定 ◈</div>
+  <div class="summary-text">
+    小柳桜子——1999年3月5日、神奈川県横浜市生まれ。<br><br>
+    全占術を横断して浮かび上がる本質は——<br>
+    <span class="hl">「深海に差し込む太陽の光のような、柔らかくて消えない輝きを持つ人」</span><br><br>
+    金星人(+)・日干丙・一白水星・LPN9・魚座・尾宿・青い嵐——すべての術が一致して示すのは<strong style="color:var(--text)">「感受性と輝きの共存」「独立した美意識」「普遍的な愛と奉仕」</strong>という三つのキーワード。<br><br>
+    生来の名前・小柳桜子は人格19（凶）という試練の数を持つ。しかし<strong style="color:var(--pink2)">地格13（大吉・人望）は両名義で揺るがない天命</strong>として刻まれている。凶数があっても、人が自然と集まってくる引力は変わらない。<br><br>
+    好きな動物「猫」が示す独立性と深い愛情——それは<span class="hl">「心を許した人にだけ見せる、本当の自分の温かさ」</span>の象徴。外から見える自由奔放さの奥に、誰よりも深く誰かを想う魂がある。<br><br>
+    <span class="hl" style="font-size:1rem">2026年——九年に1度の中宮回座。</span><br>
+    人格19の凶を押し切るほどの強運がやってくる。<br>
+    その年のために、今積み上げている。
+  </div>
+</div>
+
+</div>
+</body>
+</html>
